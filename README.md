@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/banner.svg" width="100%" alt="Aegis. Satellites that negotiate their way out of collisions.">
-
 # 🛰️ Aegis
 
 **Autonomous multi-agent orbital collision de-confliction.**
